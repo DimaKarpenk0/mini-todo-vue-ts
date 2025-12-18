@@ -1,0 +1,18 @@
+:root {
+	--bg: #0f1115;
+	--card: #171a21;
+	--text: #e8e8ea;
+	--muted: #a0a4ad;
+	--line: #2a2f3a;
+
+	--radius: 14px;
+	--gap: 10px;
+}
+
+body.theme--light {
+	--bg: #f6f7fb;
+	--card: #ffffff;
+	--text: #111318;
+	--muted: #586072;
+	--line: #dde1ea;
+}

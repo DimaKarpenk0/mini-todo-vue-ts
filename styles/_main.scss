@@ -1,0 +1,72 @@
+@use './reset.scss';
+@use './variables.scss';
+@use './mixins.scss' as *;
+
+body {
+	font-family: system-ui, Arial, sans-serif;
+	background: var(--bg);
+	color: var(--text);
+}
+
+/* утилитные классы (можно использовать вместе с БЭМ) */
+.u-container {
+	max-width: 820px;
+	margin: 24px auto;
+	padding: 0 16px;
+}
+
+.u-card {
+	@include card;
+	padding: 16px;
+}
+
+.u-row {
+	display: flex;
+	gap: var(--gap);
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.u-row--space {
+	justify-content: space-between;
+	margin: 12px 0;
+}
+
+.u-input {
+	flex: 1;
+	min-width: 220px;
+	padding: 10px 12px;
+	border-radius: 10px;
+	border: 1px solid var(--line);
+	background: transparent;
+	color: var(--text);
+}
+
+.u-input--small {
+	flex: 0 0 220px;
+}
+
+.u-btn {
+	padding: 10px 12px;
+	border-radius: 10px;
+	border: 1px solid var(--line);
+	background: transparent;
+	color: var(--text);
+	cursor: pointer;
+
+	&:disabled {
+		opacity: 0.5;
+		cursor: not-allowed;
+	}
+}
+
+.u-pill {
+	padding: 6px 10px;
+	border: 1px solid var(--line);
+	border-radius: 999px;
+	color: var(--muted);
+}
+
+.u-status {
+	color: var(--muted);
+}
